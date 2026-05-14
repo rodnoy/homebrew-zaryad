@@ -3,10 +3,10 @@ cask "zaryad" do
   version "0.0.0"
   sha256 "PLACEHOLDER_SHA256"
 
-  url "https://github.com/OWNER/zaryad/releases/download/v#{version}/Zaryad-#{version}-universal.dmg"
+  url "https://github.com/rodnoy/zaryad/releases/download/v#{version}/Zaryad-#{version}-universal.dmg"
   name "Zaryad"
   desc "macOS battery and charger monitor"
-  homepage "https://github.com/OWNER/zaryad"
+  homepage "https://github.com/rodnoy/zaryad"
 
   depends_on macos: ">= :sonoma"
 
